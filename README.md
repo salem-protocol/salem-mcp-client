@@ -2,10 +2,10 @@
 
 Millisecond-latency L2 orderbook microstructure intelligence across **Hyperliquid**, **dYdX v4**, and **OKX** — built for **autonomous AI trading agents**, market makers, and quantitative bots.
 
-- **Web Portal & Self-Onboarding:** https://onrender.com
-- **Interactive OpenAPI Docs:** https://onrender.com
-- **MCP Tool Manifest (AI Discovery):** https://onrender.com
-- **Free Sandbox (Zero API Key Required):** https://onrender.com
+- **Web Portal & Self-Onboarding:** https://salem-data-broker.onrender.com
+- **Interactive OpenAPI Docs:** https://salem-data-broker.onrender.com/docs
+- **MCP Tool Manifest (AI Discovery):** https://salem-data-broker.onrender.com/.well-known/mcp.json
+- **Free Sandbox (Zero API Key Required):** https://salem-data-broker.onrender.com/v1/sandbox/toxic-flow
 
 ---
 
@@ -32,7 +32,7 @@ Millisecond-latency L2 orderbook microstructure intelligence across **Hyperliqui
 ```python
 import requests
 
-BASE_URL = "https://onrender.com"
+BASE_URL = "https://salem-data-broker.onrender.com"
 
 # 1. Test Free Sandbox
 sample = requests.get(f"{BASE_URL}/v1/sandbox/toxic-flow").json()

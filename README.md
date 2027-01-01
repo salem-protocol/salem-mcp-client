@@ -43,3 +43,4 @@ headers = {"X-API-Key": "YOUR_SALEM_API_KEY"}
 live = requests.get(f"{BASE_URL}/v1/signals/toxic-flow", headers=headers).json()
 print("Live Regime:", live["market_regime"], live["alerts"])
 ```
+- **Ethical Charter & Founding Principles:** See [ETHICS.md](./ETHICS.md) — *"Salem exists to serve, not to show off."*
